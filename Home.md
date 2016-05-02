@@ -37,5 +37,13 @@ ceridwen explaination:
 > So I'm going to be using that script again at some point on the rest of 
 > astroid :).
 
-
 The refactoring script isn't released yet.
+
+#### TODO describe more
+
+* custom Advanced Editor for a Python based DSL for technicians at a Space company (yeah, RedBaron is used in a toolchain to talk to satellites)
+* hackeragenda demo
+* hackeragenda script to add a meetup
+* someone used it to replace print statement with python logger call in hundred of files
+* apparently someone made a code minimifier with it
+* used in some tests of flask
