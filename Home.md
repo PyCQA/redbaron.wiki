@@ -47,3 +47,4 @@ The refactoring script isn't released yet.
 * someone used it to replace print statement with python logger call in hundred of files
 * apparently someone made a code minimifier with it
 * used in some tests of flask
+* used in this scientific paper https://hal-mines-paristech.archives-ouvertes.fr/hal-01352808/document
